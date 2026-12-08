@@ -7,7 +7,7 @@ function getDay2() {
     html: `
       <div class="subheader">1️⃣ 京都站(JR奈良線) → 宇治</div>
       <ul>
-        <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=Uji" target="_blank" rel="noopener noreferrer">⏲️京都站→宇治</a></li>
+        <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=宇治" target="_blank" rel="noopener noreferrer">⏲️京都站→宇治</a></li>
         <li><strong>8點:01、15、23、37、56</strong></li>
         <li><strong>9點:04、15、27、34、45、57</strong></li>
         
