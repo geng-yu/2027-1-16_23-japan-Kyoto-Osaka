@@ -5,11 +5,12 @@ function getDay2() {
     fullTitle: "Day 2(日): 宇治 & 任天堂博物館",
     caption: "1/17｜任天堂 15:30 場",
     html: `
-      <div class="subheader">1️⃣ 京都站 → 宇治</div>
+      <div class="subheader">1️⃣ 京都站(JR奈良線) → 宇治</div>
       <ul>
-        <li>京都站 JR 奈良線 → 宇治</li>
+        <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=奈良" target="_blank" rel="noopener noreferrer">⏲️京都站→宇治</a></li>
         <li><strong>8點:01、15、23、37、56</strong></li>
         <li><strong>9點:04、15、27、34、45、57</strong></li>
+        
       </ul>
       ${btn("🚃 JR 宇治站", "JR Uji Station", "transit")}
       <hr>
