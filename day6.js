@@ -59,7 +59,13 @@ function getDay6() {
       </div>
       <hr>
 
-      <div class="subheader">7️⃣ 錦市場</div>
+      <div class="subheader">7️⃣ Patagonia</div>
+      <ul>
+      </ul>
+      ${btn("📍 Patagonia", "35.00381657671865, 135.76513566074715", "walking")}
+      <hr>
+
+      <div class="subheader">8️⃣ 錦市場</div>
       <ul>
         <li>玉子燒、豆乳甜甜圈、烤麻糬、章魚蛋</li>
         <li>大部分店 18:00 前收</li>
@@ -68,7 +74,7 @@ function getDay6() {
       ${showFoodTable("錦市場")}
       <hr>
 
-     <div class="subheader">8️⃣ 京都 → 環球城飯店</div>
+     <div class="subheader">9️⃣ 京都 → 環球城飯店</div>
       <ul>
         <li><strong>京都 → 大阪</strong>：JR 新快速（只搭這個）</li>
         <li><strong>大阪 → 西九条 → USJ</strong>：大阪1號月台 → 西九条對面3號月台</li>
