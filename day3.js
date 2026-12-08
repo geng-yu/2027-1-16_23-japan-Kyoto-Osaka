@@ -104,7 +104,7 @@ function getDay3() {
       <hr>
 
            <details class="expander expander-error">
-        <summary>備案 ①箱館山 ②③</summary>
+        <summary>備案①箱館山②奧伊吹③マキノ高原</summary>
         <div class="expander-body">
           <ul>
             <li>①白鬚神社→箱館山→貴船</li>
