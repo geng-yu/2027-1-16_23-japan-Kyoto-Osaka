@@ -104,16 +104,21 @@ function getDay3() {
       <hr>
 
            <details class="expander expander-error">
-        <summary>備用方案 山谷纜車停駛 → 改箱館山</summary>
+        <summary>備案 ①箱館山 ②③</summary>
         <div class="expander-body">
           <ul>
-            <li>順序改成：白鬚神社 → 箱館山 → 回程</li>
-            <li>箱館山：8 人座纜車上山 8 分，Play Zone 雪遊區（有雪上電扶梯）、Snow Rafting 雪筏</li>
-            <li>京都出發約 1hr20，白鬚神社往北 25 分</li>
+            <li>①白鬚神社→箱館山→貴船</li>
+            <li>②奧伊吹→貴船</li>
+            <li>③マキノ高原＋水杉大道→白鬚→貴船</li>
           </ul>
-          <p style="margin-top:8px;">兩邊都不能上 → 今天改跑 D4 舟屋日內容，明天再賭雪日</p>
-          ${codeBlock("MapCode：380 059 028*16")}
-          ${btn("🚗 箱館山滑雪場🅿️", "35.42761994200102, 135.996006812276", "driving")}
+          <div class="cols">
+            <div class="col">${btn("①箱館山", "35.42761994200102, 135.996006812276", "driving")}</div>
+            <div class="col">${btn("②奧伊吹", "35.52241571507781, 136.3862377164153", "driving")}</div>
+          </div>
+          <div class="cols">
+            <div class="col">${btn("③マキノ高原", "35.495489293514545, 136.03543410867786", "driving")}</div>
+            <div class="col">${btn("③水杉大道", "35.487368472527734, 136.03714964813307", "driving")}</div>
+          </div>
         </div>
       </details>
     `
