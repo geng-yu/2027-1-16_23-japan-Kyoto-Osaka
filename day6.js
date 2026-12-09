@@ -99,7 +99,8 @@ function getDay6() {
             <tbody>
               <tr><td><strong>15</strong></td><td>00・15・30・45</td></tr>
               <tr><td><strong>16</strong></td><td>00・15・29・44・59</td></tr>
-              <tr><td><strong>17</strong></td><td>14・29・44</td></tr>
+              <tr><td><strong>17</strong></td><td>14・29・44・59</td></tr>
+              <tr><td><strong>18</strong></td><td>14・29・44・59</td></tr>
             </tbody>
           </table>
         </div>
