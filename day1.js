@@ -31,7 +31,10 @@ function getDay1() {
       <ul>
         <li><strong>京都拉麵小路</strong>（京都駅ビル 10F）</li>
       </ul>
-      ${btn("📍 京都拉麵小路", "Kyoto Ramen Koji", "walking")}
+      <div class="cols">
+        <div class="col">${btn("📍 京都拉麵小路", "Kyoto Ramen Koji", "walking")}</div>
+        <div class="col">${btn("📍 Katsu田 炸豬排", "34.98930647725781, 135.7584489957823", "walking")}</div>
+      </div>
       ${showFoodTable("京都飯店-吃")}
       ${showFoodTable("京都飯店-逛")}
     `
