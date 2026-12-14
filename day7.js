@@ -42,6 +42,7 @@ function getDay7() {
       </ul>
       ${showFoodTable("環球影城")}
       <hr>
+      ${btn("🏨 京阪環球影城塔樓", "Hotel Keihan Universal Tower", "walking")}
       ${showFoodTable("環球城")}
 
       <div class="alert alert-info">
