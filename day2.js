@@ -54,7 +54,7 @@ function getDay2() {
 
       <div class="subheader">7️⃣ JR宇治(往奈良) → JR小倉</div>
       <ul>
-        <li><strong>14:30集合</strong>  <a href="https://transit.yahoo.co.jp/search/result?from=宇治to=Ogura" target="_blank" rel="noopener noreferrer">⏲️宇治→小倉</a></li>
+        <li><strong>14:30集合</strong>  <a href="https://transit.yahoo.co.jp/search/result?from=宇治&to=Ogura" target="_blank" rel="noopener noreferrer">⏲️宇治→小倉</a></li>
         <li><strong>14點 26、37、52、56</strong></li>
         <li><strong>15點 07</strong></li>
         <li>計程車約250$</li>
