@@ -52,10 +52,11 @@ function getDay2() {
       ${btn("📍 中村藤吉 本店", "34.88950441061812, 135.80175749116992", "walking")}
       <hr>
 
-      <div class="subheader">7️⃣ 宇治 → JR 小倉 → 任天堂博物館</div>
+      <div class="subheader">7️⃣ JR宇治(往奈良) → JR小倉</div>
       <ul>
-        <li><strong>14:30集合</strong> (班次 26分/37分/52分/56分)</li>
-        <li>JR宇治站(往奈良) →(2分) <strong>JR小倉</strong></li>
+        <li><strong>14:30集合</strong>  <a href="https://transit.yahoo.co.jp/search/result?from=宇治to=Ogura" target="_blank" rel="noopener noreferrer">⏲️宇治→小倉</a></li>
+        <li><strong>14點 26、37、52、56</strong></li>
+        <li><strong>15點 07</strong></li>
         <li>計程車約250$</li>
       </ul>
       ${btn("🚃 JR 小倉站", "JR Ogura Station Uji", "transit")}
