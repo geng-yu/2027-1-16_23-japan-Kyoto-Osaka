@@ -13,6 +13,8 @@ function getDay1() {
       <div class="subheader">1️⃣ 關空 → Haruka(75分)→ 京都</div>
       <ul>
         <li><strong>14:45</strong> 落地</li>
+        <li><strong>15點14、44 | 16點14、44 | 17點14、44</strong></li>
+        <li><strong>18點15、45 | 19點16、45 | 20點16、46</strong></li>
         <li><a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></li>
         <li>買ICOCA(兒童)、便利商店買食物</li>
       </ul>
