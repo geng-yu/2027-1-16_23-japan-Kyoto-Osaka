@@ -46,10 +46,9 @@ function getDay7() {
       ${showFoodTable("環球城")}
 
       <div class="alert alert-info">
-        <p>💡 提醒：明天回程</p>
+        <p>💡 提醒：明天10:00 退房</p>
         <ul>
-          <li>利木津巴士班次再確認一次（乘車處 1）</li>
-          <li>行李先整理</li>
+          <li>利木津巴士 10:50 班次（乘車處 1）</li>
         </ul>
       </div>
     `
