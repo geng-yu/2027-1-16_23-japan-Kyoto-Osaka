@@ -10,7 +10,7 @@ function getDay1() {
         <div>11:15 TPE 起飛 → 14:45 KIX 抵達</div>
       </div>
 
-      <div class="subheader">1️⃣ 關空 → Haruka(75分)→ 京都</div>
+      <div class="subheader">1️⃣ Haruka(75分)→ 京都</div>
       <ul>
         <li><strong>14:45</strong> 落地</li>
         <li><strong>15點</strong>14、44 | </strong>16點</strong>14、44 | </strong>17點</strong>14、44</li>
@@ -31,7 +31,7 @@ function getDay1() {
 
       <div class="subheader">3️⃣ 晚餐：京都站</div>
       <ul>
-        <li><strong>京都拉麵小路</strong>（京都駅ビル 10F）</li>
+        <li>京都拉麵小路(京都駅10F)、Katsu田 炸豬排</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("📍 京都拉麵小路", "Kyoto Ramen Koji", "walking")}</div>
