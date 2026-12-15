@@ -8,6 +8,16 @@ function getDay1() {
       <div class="border-card">
         <h3>🛫 國泰航空 CX564</h3>
         <div>11:15 TPE 起飛 → 14:45 KIX 抵達</div>
+        <details class="expander">
+        <summary>手寫入境卡</summary>
+        <div class="expander-body">
+          <ul>
+            <li>①白鬚神社→箱館山→貴船</li>
+            <li>②奧伊吹→貴船</li>
+            <li>③マキノ高原＋水杉大道→白鬚→貴船</li>
+          </ul>
+        </div>
+      </details>
       </div>
 
       <div class="subheader">1️⃣ Haruka(75分)→ 京都</div>
