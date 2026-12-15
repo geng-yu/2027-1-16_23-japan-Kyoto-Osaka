@@ -24,8 +24,8 @@ function getDay1() {
 
       <div class="subheader">2️⃣ 22 PIECES</div>
       <ul>
-        <li>Adress:601-8001京都市南区東九条室町9-4</li>
-        <li>Tel:0756445115</li>
+        <li>Adress: 601-8001京都市南区東九条室町9-4</li>
+        <li>Tel: 0756445115</li>
       </ul>
       ${btn("🏠 22 PIECES", "22 PIECES Kyoto", "walking")}
       <hr>
