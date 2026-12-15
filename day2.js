@@ -8,8 +8,8 @@ function getDay2() {
       <div class="subheader">1️⃣ 京都站(JR奈良線) → 宇治</div>
       <ul>
         <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=宇治" target="_blank" rel="noopener noreferrer">⏲️京都站→宇治</a></li>
-        <li><strong>8點 01、15、23、37、56</strong></li>
-        <li><strong>9點 04、15、27、34、45、57</strong></li>
+        <li><strong>8點</strong> 01、15、23、37、56</li>
+        <li><strong>9點</strong> 04、15、27、34、45、57</li>
         
       </ul>
       ${btn("🚃 JR 宇治站", "JR Uji Station", "transit")}
@@ -54,9 +54,9 @@ function getDay2() {
 
       <div class="subheader">7️⃣ JR宇治(往奈良) → JR小倉</div>
       <ul>
-        <li><strong>14:30集合</strong>  <a href="https://transit.yahoo.co.jp/search/result?from=宇治&to=じぇいあーるおぐらえき" target="_blank" rel="noopener noreferrer">⏲️宇治→小倉</a></li>
-        <li><strong>14點 26、37、52、56</strong></li>
-        <li><strong>15點 07</strong></li>
+        <li><strong>14:30 集合</strong>  <a href="https://transit.yahoo.co.jp/search/result?from=宇治&to=じぇいあーるおぐらえき" target="_blank" rel="noopener noreferrer">⏲️宇治→小倉</a></li>
+        <li><strong>14點</strong> 26、37、52、56</li>
+        <li><strong>15點</strong> 07</li>
         <li>計程車約250$</li>
       </ul>
       ${btn("🚃 JR 小倉站", "JR Ogura Station Uji", "transit")}
@@ -74,6 +74,7 @@ function getDay2() {
 
       <div class="subheader">9️⃣ 回 22 PIECES</div>
       <ul>
+        <li><a href="https://transit.yahoo.co.jp/search/result?from=じぇいあーるおぐらえき&to=京都" target="_blank" rel="noopener noreferrer">⏲️小倉→京都站</a></li>
         <li>唐吉訶德24H，明天飲料零食順便買</li>
         <li>多買一點食物，明天山上吃</li>
       </ul>
