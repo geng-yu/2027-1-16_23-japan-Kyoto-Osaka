@@ -30,7 +30,7 @@ function getDay6() {
       </div>
       <hr>
 
-      <div class="subheader">4️⃣ 三宅一生、藍瓶咖啡(HUMAN MADE)</div>
+      <div class="subheader">4️⃣ 三宅一生、藍瓶咖啡</div>
       <ul>
         <li>三宅一生 → 藍瓶(HUMAN MADE)</li>
       <div class="cols">
