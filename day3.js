@@ -74,11 +74,13 @@ function getDay3() {
       ${btn("⛩️ 貴船神社(燈)", "35.12122600441969, 135.76316511443252", "walking")}
       <hr>
 
-      <div class="subheader">7️⃣ 貴船神社-奧宮(備)</div>
+      <div class="subheader">7️⃣ GION GOZU 四条店</div>
       <ul>
-        <li>貴船最有神域感的地方</li>
+        <li>22:00 關</li>
+        <li>布丁: 原味|焙茶|伯爵茶|巧克力|牛奶|抹茶</li>
+        <li>奶油夾心餅乾: 巧克力|鹹|白味噌</li>
       </ul>
-      ${btn("⛩️ 貴船神社(奧宮🅿️)", "35.128346903080796, 135.76514244871177", "driving")}
+      ${btn("🍮 GION GOZU 四条店", "35.00374520993944, 135.77629940792312", "driving")}
       <hr>
 
       <div class="subheader">8️⃣ 回京都</div>
