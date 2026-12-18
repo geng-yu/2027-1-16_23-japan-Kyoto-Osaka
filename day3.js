@@ -38,7 +38,7 @@ function getDay3() {
       <div class="subheader">4️⃣ 浮御堂(備)</div>
       <ul>
         <li><strong>浮御堂</strong>：湖上佛堂(20分，回程順路)</li>
-        <li><strong>▲ 水杉林蔭大道</strong>(往北40分，放棄貴船才去)</li>
+        <li><strong>水杉林蔭大道</strong>(往北40分，放棄貴船才去)</li>
       </ul>
       ${codeBlock("浮御堂MapCode：616 065 775*62")}
       <div class="cols">
