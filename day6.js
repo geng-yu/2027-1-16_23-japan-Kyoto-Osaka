@@ -64,9 +64,10 @@ function getDay6() {
       ${btn("📍 Patagonia", "35.00381657671865, 135.76513566074715", "walking")}
       <hr>
 
-      <div class="subheader">8️⃣ 錦市場、壽喜燒</div>
+      <div class="subheader">8️⃣ 午晚餐</div>
       <ul>
         <li></strong>錦市場:</strong>玉子燒、豆乳甜甜圈、烤麻糬、章魚蛋</li>
+        <li>關西壽喜燒</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("📍 錦市場", "35.00502728663626, 135.767164110694", "walking")}</div>
