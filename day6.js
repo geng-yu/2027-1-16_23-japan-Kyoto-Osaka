@@ -5,16 +5,11 @@ function getDay6() {
     fullTitle: "Day 6(四): 河源町 & 大阪",
     caption: "1/21 (四)｜京都 → 大阪 ",
     html: `
-      <div class="subheader">1️⃣ 退房 + 吃早餐</div>
+      <div class="subheader">1️⃣ 退房 + 寄行李</div>
       <ul>
-        <li><strong>09:30</strong> 退房 → 京都站吃早餐</li>
-        <li>不要吃太飽，11點HARBS午餐(大丸)</li>
+        <li><strong>09:00</strong> 退房</li>
       </ul>
-      <div class="cols">
-        <div class="col">${btn("麥當勞", "34.98454586015907, 135.76008179227625", "walking")}</div>
-        <div class="col">${btn("星乃咖啡", "34.98455235184084, 135.75965338209778", "walking")}</div>
-        <div class="col">${btn("CAFFÈ VELOCE", "34.98461196987081, 135.76023978598135", "walking")}</div>
-      </div>
+
       <hr>
 
       <div class="subheader">2️⃣ 寶可夢中心 </div>
@@ -24,9 +19,9 @@ function getDay6() {
       ${btn("📍 SUINA室町", "35.003523277790606, 135.75844735896658", "transit")}
       <hr>
       
-      <div class="subheader">3️⃣ 午餐 </div>
+      <div class="subheader">3️⃣ 早午餐 </div>
       <ul>
-        <li>大丸3F:HARBS義大利麵(11:00)、水果千層</li>
+        <li>大丸3F:HARBS義大利麵(11am)、水果千層(10am)</li>
         <li>勝田炸豬排</li>
       </ul>
       <div class="cols">
