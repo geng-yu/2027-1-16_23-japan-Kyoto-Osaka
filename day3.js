@@ -77,13 +77,13 @@ function getDay3() {
       <div class="subheader">7️⃣ GION GOZU 四条店</div>
       <ul>
         <li>22:00 關</li>
-        <li>布丁: 原味|焙茶|伯爵茶|巧克力|牛奶|抹茶</li>
-        <li>奶油夾心餅乾: 巧克力|鹹|白味噌</li>
+        <li>布丁: 原味・焙茶・伯爵茶・巧克力・牛奶・抹茶</li>
+        <li>奶油夾心餅乾: 巧克力・鹹・白味噌</li>
       </ul>
       ${btn("🍮 GION GOZU 四条店", "35.00374520993944, 135.77629940792312", "driving")}
       <hr>
 
-      <div class="subheader">8️⃣ 回京都</div>
+      <div class="subheader">8️⃣ 飯店</div>
       <ul>
         <li>🍽 晚餐：京都站周邊</li>
       </ul>
