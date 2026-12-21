@@ -28,6 +28,7 @@ function getDay5() {
       <ul>
         <li>Porta地下街:伴手禮、餐廳</li>
         <li>JR京都伊勢丹:精品、美妝</li>
+        <li>伊勢丹95折:載<a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">APP</a>→2F免稅開通</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("📍 Porta地下街", "京都Porta", "walking")}</div>
