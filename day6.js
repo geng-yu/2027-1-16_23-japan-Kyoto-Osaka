@@ -49,7 +49,8 @@ function getDay6() {
 
       <div class="subheader">6️⃣ 高島屋 </div>
       <ul>
-        <li><strong>高島屋</strong>：7F:任天堂、B1:抹茶粉(丸久／一保堂)</li>
+        <li>7F 免稅櫃台領95折卡</li>
+        <li>7F:任天堂、B1:抹茶粉(丸久、一保堂)</li>
         <li><strong>京都河原町花園</strong>：B1 扭蛋百貨</li>
       </ul>
       <div class="cols">
