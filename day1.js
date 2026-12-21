@@ -14,7 +14,8 @@ function getDay1() {
       <ul>
         <li><strong>14:45</strong> 落地</li>
         <li>買ICOCA(兒童)、便利商店買食物</li>
-        <li>
+      
+      </ul>
         <details class="expander">
           <summary style="text-align:left; justify-content:flex-start;">HARUKA 時刻表 | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
            <ul>
@@ -33,8 +34,8 @@ function getDay1() {
             <li><strong>19點 </strong>00・20・40・55 | <strong>20點 </strong>10・30・50</li>
           </ul>
         </details>
-        </li>
-      </ul>
+        
+      
       ${btn("🚆JR 關西機場站 (Haruka 月台)", "Kansai-Airport Station JR", "walking")}
       
       <hr>
