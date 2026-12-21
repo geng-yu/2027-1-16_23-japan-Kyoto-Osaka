@@ -15,7 +15,7 @@ function getDay1() {
         <li><strong>14:45</strong> 落地</li>
         <li>買ICOCA(兒童)、便利商店買食物</li>
         <li>
-          <details>
+          <details class="expander">
             <summary>HARUKA 時刻表(京都) | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
             <ul>
               <li><strong>15點 </strong>14・44 | <strong>16點 </strong>14・44 | <strong>17點 </strong>14・44</li>
@@ -24,7 +24,7 @@ function getDay1() {
           </details>
         </li>
         <li>
-          <details>
+          <details class="expander">
             <summary>利木津巴士 時刻表(京都) | 機場1F 8號站</summary>
             <ul>
               <li><strong>15點 </strong>15・30・45 | <strong>16點 </strong>00・20・40</li>
