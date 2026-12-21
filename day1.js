@@ -25,7 +25,7 @@ function getDay1() {
         </li>
         <li>
           <details>
-            <summary>利木津巴士 時刻表(京都)</summary>
+            <summary>利木津巴士 時刻表(京都) | 機場1F 8號站</summary>
             <ul>
               <li><strong>15點 </strong>15・30・45 | <strong>16點 </strong>00・20・40</li>
               <li><strong>17點 </strong>00・20・40 | <strong>18點 </strong>00・20・40</li>
