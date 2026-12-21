@@ -25,8 +25,9 @@ function getDay1() {
         </li>
         <li>
           <details class="expander">
-            <summary>利木津巴士 時刻表(京都) | 機場1F→ Gate C/D買票→ 8號站</summary>
+            <summary>利木津巴士 時刻表(京都) | Gate C/D買票</summary>
             <ul>
+              <li>機場1F → Gate C/D買票 → 8號站</li>
               <li><strong>15點 </strong>15・30・45 | <strong>16點 </strong>00・20・40</li>
               <li><strong>17點 </strong>00・20・40 | <strong>18點 </strong>00・20・40</li>
               <li><strong>19點 </strong>00・20・40・55 | <strong>20點 </strong>10・30・50</li>
