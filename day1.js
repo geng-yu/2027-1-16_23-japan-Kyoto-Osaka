@@ -10,13 +10,29 @@ function getDay1() {
         <div>11:15 TPE 起飛 → 14:45 KIX 抵達</div>
       </div>
 
-      <div class="subheader">1️⃣ Haruka(75分)→ 京都</div>
+      <div class="subheader">1️⃣ Haruka | 利木津 → 京都</div>
       <ul>
         <li><strong>14:45</strong> 落地</li>
-        <li><strong>15點 </strong>14・44 | <strong>16點 </strong>14・44 | <strong>17點 </strong>14・44</li>
-        <li><strong>18點 </strong>15・45 | <strong>19點 </strong>16・45 | <strong>20點 </strong>16・46</li>
-        <li><a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></li>
         <li>買ICOCA(兒童)、便利商店買食物</li>
+        <li>
+          <details>
+            <summary>HARUKA 時刻表(京都) | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
+            <ul>
+              <li><strong>15點 </strong>14・44 | <strong>16點 </strong>14・44 | <strong>17點 </strong>14・44</li>
+              <li><strong>18點 </strong>15・45 | <strong>19點 </strong>16・45 | <strong>20點 </strong>16・46</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>利木津巴士 時刻表(京都)</summary>
+            <ul>
+              <li><strong>15點 </strong>15・30・45 | <strong>16點 </strong>00・20・40</li>
+              <li><strong>17點 </strong>00・20・40 | <strong>18點 </strong>00・20・40</li>
+              <li><strong>19點 </strong>00・20・40・55 | <strong>20點 </strong>10・30・50</li>
+            </ul>
+          </details>
+        </li>
       </ul>
       ${btn("🚆JR 關西機場站 (Haruka 月台)", "Kansai-Airport Station JR", "walking")}
       
