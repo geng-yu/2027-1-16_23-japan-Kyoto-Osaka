@@ -74,7 +74,7 @@ function getDay2() {
 
       <div class="subheader">9️⃣ 回 22 PIECES</div>
       <ul>
-        <li><a href="https://transit.yahoo.co.jp/search/result?from=じぇいあーるおぐらえき&to=京都" target="_blank" rel="noopener noreferrer">⏲️小倉→京都站</a></li>
+        <li><a href="https://transit.yahoo.co.jp/search/result?from=小倉(京都府)&to=京都" target="_blank" rel="noopener noreferrer">⏲️小倉→京都站</a></li>
         <li>唐吉訶德24H，明天飲料零食順便買</li>
         <li>多買一點食物，明天山上吃</li>
       </ul>
