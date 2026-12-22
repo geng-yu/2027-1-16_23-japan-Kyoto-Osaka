@@ -2,7 +2,7 @@ function getDay6() {
   return {
     key: "Day6\n1/21 四",
     date: "2027-01-21",
-    fullTitle: "Day 6(四): 河源町 & 大阪",
+    fullTitle: "Day 6(四): 河原町 & 大阪",
     caption: "1/21 (四)｜京都 → 大阪 ",
     html: `
       <div class="subheader">1️⃣ 退房 + 寄行李</div>
@@ -67,7 +67,7 @@ function getDay6() {
 
       <div class="subheader">8️⃣ 午晚餐</div>
       <ul>
-        <li></strong>錦市場:</strong>玉子燒、豆乳甜甜圈、烤麻糬、章魚蛋</li>
+        <li>錦市場: 玉子燒、豆乳甜甜圈、烤麻糬、章魚蛋</li>
         <li>關西壽喜燒</li>
       </ul>
       <div class="cols">
