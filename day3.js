@@ -77,8 +77,8 @@ function getDay3() {
       <div class="subheader">7️⃣ GION GOZU 四条店</div>
       <ul>
         <li>22:00 關(外帶)，布丁¥680・餅乾¥400</li>
-        <li><strong>布丁:<strong>原味・焙茶・伯爵茶・巧克力・牛奶・抹茶・芝麻</li>
-        <li><strong>奶油夾心餅乾:<strong>巧克力・鹹・白味噌</li>
+        <li><strong>布丁:<strong> 原味・焙茶・伯爵茶・巧克力・牛奶・抹茶・芝麻</li>
+        <li><strong>奶油夾心餅乾: <strong>巧克力・鹹・白味噌</li>
       </ul>
       ${btn("🍮 GION GOZU 四条店", "35.00374520993944, 135.77629940792312", "driving")}
       <hr>
