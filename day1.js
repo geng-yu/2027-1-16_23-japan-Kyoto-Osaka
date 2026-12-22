@@ -40,7 +40,7 @@ function getDay1() {
         
       
       ${btn("🚆JR 關西機場站 (Haruka 月台)", "Kansai-Airport Station JR", "walking")}
-      
+      月台 → 2F JR西口 → 左轉 → 八条西口
       <hr>
 
       <div class="subheader">2️⃣ 22 PIECES</div>
