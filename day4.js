@@ -8,14 +8,14 @@ function getDay4() {
       <div class="subheader">1️⃣ 天橋立</div>
       <ul>
         <li><strong>08:00</strong> 出發（約 2hr）</li>
-        <li>道の駅 京丹波 味夢の里（休息站，丹波栗、黑豆點心）</li>
+        <li>道の駅 京丹波 味夢の里（休息站: 黑豆、栗子產品）</li>
       </ul>
       <div class="cols">
-        <div class="col">${codeBlock("中途休息站MapCode：344 245 245*10")}</div>
+        <div class="col">${codeBlock("休息站MapCode：344 245 245*10")}</div>
         <div class="col">${codeBlock("天橋立MapCode：197 202 313*41")}</div>
       </div>
       <div class="cols">
-        <div class="col">${btn("🚗中途休息站🅿️", "35.155487637910184, 135.4151181669732", "driving")}</div>
+        <div class="col">${btn("🚗休息站🅿️", "35.155487637910184, 135.4151181669732", "driving")}</div>
         <div class="col">${btn("🚗天橋立 View Land🅿️", "35.55598937942707, 135.18432345495142", "driving")}</div>
       </div>
       <hr>
