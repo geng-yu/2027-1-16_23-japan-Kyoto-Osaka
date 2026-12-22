@@ -8,7 +8,6 @@ function getDay3() {
       <div class="subheader">1️⃣ 取車</div>
       <ul>
         <li><strong>08:00</strong> 取車(48hr，雪胎、四驅、ETC)</li>
-        <li>預約號碼: 26093001336</li>
         <li>早餐租車旁LAWSON、多買一點當中餐</li>
       </ul>
       ${btn("🚶 NISSAN Rent A Car Kyoto", "34.984459129730546, 135.7547459938482", "walking")}
