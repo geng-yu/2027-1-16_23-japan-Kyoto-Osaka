@@ -27,7 +27,7 @@ function getDay5() {
       <div class="subheader">3️⃣ 車站附近吃/逛</div>
       <ul>
         <li>Porta地下街:伴手禮、餐廳</li>
-        <li>伊勢丹:精品、美妝(95折:<a href="https://cp.mistore.jp/global/en/app.html" target="_blank" rel="noopener noreferrer">APP</a>註冊→2F免稅櫃台開通)</li>
+        <li>伊勢丹:精品、美妝(95折: <a href="https://cp.mistore.jp/global/en/app.html" target="_blank" rel="noopener noreferrer">APP</a> 註冊→2F免稅櫃台開通)</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("📍 Porta地下街", "京都Porta", "walking")}</div>
