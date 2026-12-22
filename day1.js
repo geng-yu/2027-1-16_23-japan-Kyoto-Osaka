@@ -13,7 +13,7 @@ function getDay1() {
       <div class="subheader">1️⃣ Haruka | 利木津 → 京都</div>
       <ul>
         <li><strong>14:45</strong> 落地</li>
-        <li>買ICOCA(兒童)、便利商店買食物</li>
+        <li>兒童ICOCA(多儲1000日元)、便利商店買食物</li>
       </ul>
         <details class="expander">
           <summary>HARUKA 時刻表 | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
