@@ -24,7 +24,7 @@ function getDay1() {
             <li><strong>15點 </strong>14・44 | <strong>16點 </strong>14・44 | <strong>17點 </strong>14・44</li>
             <li><strong>18點 </strong>15・45 | <strong>19點 </strong>16・45 | <strong>20點 </strong>16・46</li>
           </ul>
-         </details>
+        </details>
         <details class="expander">
           <summary>利木津巴士 時刻表 | Gate C/D買票</summary>
           <div class="expander-body">
