@@ -32,7 +32,7 @@ function getDay5() {
       <div class="cols">
         <div class="col">${btn("📍 Porta地下街", "京都Porta", "walking")}</div>
         <div class="col">${btn("📍 伊勢丹", "ジェイアール京都伊勢丹", "walking")}</div>
-      </div
+      </div>
       <hr>
 
       <div class="subheader">4️⃣ 22 PIECES</div>
