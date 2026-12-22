@@ -19,7 +19,7 @@ function getDay1() {
           <summary>HARUKA 時刻表 | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
           <div class="expander-body">
           <div class="caption" style="margin-bottom:6px;">
-            上車 : 入境1F → 2F → 過空橋
+            上車 : 入境1F → 2F → 過空橋<br>
             下車 : 2F JR西口 → 左轉 → 八条西口
           </div>
           <ul>
