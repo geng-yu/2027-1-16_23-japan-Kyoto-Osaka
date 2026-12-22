@@ -10,7 +10,7 @@ function getDay1() {
         <div>11:15 TPE 起飛 → 14:45 KIX 抵達</div>
       </div>
 
-      <div class="subheader">1️⃣ Haruka | 利木津 → 京都</div>
+      <div class="subheader">1️⃣ Haruka → 京都</div>
       <ul>
         <li><strong>14:45</strong> 落地</li>
         <li>兒童ICOCA(多儲1000日元)、便利商店買食物</li>
@@ -19,7 +19,8 @@ function getDay1() {
           <summary>HARUKA 時刻表 | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
           <div class="expander-body">
           <div class="caption" style="margin-bottom:6px;">
-            下車 → 2F JR西口 → 左轉 → 八条西口
+            上車 : 入境1F → 2F → 過空橋
+            下車 : 2F JR西口 → 左轉 → 八条西口
           </div>
           <ul>
             <li><strong>15點 </strong>14・44 | <strong>16點 </strong>14・44 | <strong>17點 </strong>14・44</li>
@@ -27,7 +28,7 @@ function getDay1() {
           </ul>
         </details>
         <details class="expander">
-          <summary>利木津巴士 時刻表 | Gate C/D買票</summary>
+          <summary>利木津巴士 時刻表 </summary>
           <div class="expander-body">
           <div class="caption" style="margin-bottom:6px;">
             機場1F → Gate C/D買票 → 8號站
