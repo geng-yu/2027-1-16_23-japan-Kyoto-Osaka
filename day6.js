@@ -80,8 +80,7 @@ function getDay6() {
       
       <div class="subheader">9️⃣ 22 PIECES 拿行李</div>
       <ul>
-        <li>Adress: 601-8001京都市南区東九条室町9-4</li>
-        <li>Tel: 0756445115</li>
+        <li>四条→1號月台(竹田.奈良)→南改札→麥當勞</li>
       </ul>
       ${btn("🏠 22 PIECES", "22 PIECES Kyoto", "transit")}
       <hr>
