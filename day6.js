@@ -81,8 +81,12 @@ function getDay6() {
 
      <div class="subheader">9️⃣ 京都 → 環球城飯店</div>
       <ul>
-        <li><strong>京都 → 大阪</strong>：JR 新快速（只搭這個）</li>
-        <li><strong>大阪 → 西九条 → USJ</strong>：大阪1號月台 → 西九条對面3號月台</li>
+        <li><strong>京都→大阪</strong>: 2F→JR西口→5月台 <strong>新快速</strong></li>
+        <li><strong>大阪→USJ</strong>：1號月台
+          <ul>
+            <li>直達：桜島行(16:15起，約15分一班)</li>
+            <li>不直達：其他車→西九条→3月台(桜島行)</li>
+          </ul>
       </ul>
 
       <details class="expander">
