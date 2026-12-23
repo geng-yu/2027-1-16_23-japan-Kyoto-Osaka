@@ -80,7 +80,7 @@ function getDay6() {
       
       <div class="subheader">9️⃣ 22 PIECES 拿行李</div>
       <ul>
-        <li>四条→1號月台(竹田.奈良)→南改札→麥當勞</li>
+        <li>四条→1號月台(竹田.奈良)→南改札</li>
       </ul>
       ${btn("🏠 22 PIECES", "22 PIECES Kyoto", "transit")}
       <hr>
