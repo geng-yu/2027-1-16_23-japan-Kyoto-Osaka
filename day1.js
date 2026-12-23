@@ -40,9 +40,6 @@ function getDay1() {
             <li><strong>19點 </strong>00・20・40・55 | <strong>20點 </strong>10・30・50</li>
           </ul>
         </details>
-        
-      
-      ${btn("🚆JR 關西機場站 (Haruka 月台)", "Kansai-Airport Station JR", "walking")}
       
       <hr>
 
