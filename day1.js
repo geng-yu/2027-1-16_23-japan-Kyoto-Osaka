@@ -14,7 +14,7 @@ function getDay1() {
       <ul>
         <li><strong>14:45</strong> 落地</li>
         <li>買食物(入境1F:羅森 | 過空橋:全家)</li>
-        <li>買兒童ICOCA(多儲1000日元)</li>
+        <li>買兒童ICOCA(¥2000)</li>
       </ul>
         <details class="expander">
           <summary>HARUKA 時刻表 | <a href="https://guest-ui.west-qr.com/#/" target="_blank" rel="noopener noreferrer">WEST QR 劃位</a></summary>
