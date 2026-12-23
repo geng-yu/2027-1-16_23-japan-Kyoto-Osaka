@@ -11,7 +11,7 @@ function getDay6() {
         <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=四条(京都市営)" target="_blank" rel="noopener noreferrer">⏲️京都站→四条</a></li>
         <li>麥當勞旁往地下鐵→ 2號月台(国際会館)→ 四条</li>
       </ul>
-      ${btn("📍 地下鐵", "34.98474362109178, 135.76018679052422", "walking")}
+      ${btn("🚃 地下鐵", "34.98474362109178, 135.76018679052422", "walking")}
       <hr>
 
       <div class="subheader">2️⃣ 寶可夢中心 </div>
