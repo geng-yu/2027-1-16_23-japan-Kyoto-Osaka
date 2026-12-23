@@ -78,8 +78,16 @@ function getDay6() {
       </div>
       ${showFoodTable("錦市場")}
       <hr>
+      
+      <div class="subheader">9️⃣ 22 PIECES 拿行李</div>
+      <ul>
+        <li>Adress: 601-8001京都市南区東九条室町9-4</li>
+        <li>Tel: 0756445115</li>
+      </ul>
+      ${btn("🏠 22 PIECES", "22 PIECES Kyoto", "transit")}
+      <hr>
 
-     <div class="subheader">9️⃣ 京都 → 環球城飯店</div>
+     <div class="subheader">🔟 京都 → 環球城飯店</div>
       <ul>
         <li><strong>京都→大阪</strong>: 2F→JR西口→5月台 <strong>新快速</strong></li>
         <li><strong>大阪→USJ</strong>：1號月台
