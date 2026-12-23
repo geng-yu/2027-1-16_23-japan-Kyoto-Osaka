@@ -65,10 +65,10 @@ function getDay2() {
 
       <div class="subheader">8️⃣ 任天堂博物館</div>
       <ul>
-        <li>入館前可免費寄物，先上廁所</li>
         <li><strong>15:30</strong> 入館；<strong>20:00 閉館</strong></li>
-        <li>入館核對護照；體驗區每人10枚硬幣</li>
-        <li>晚餐 河原町/京都車站 吃</li>
+        <li>入館前寄物、上廁所</li>
+        <li>對護照、安檢(只能帶 可鎖緊飲料)</li>
+        <li>體驗區每人10枚硬幣</li>
       </ul>
       ${btn("📍 任天堂博物館", "Nintendo Museum", "walking")}
       <hr>
@@ -76,8 +76,9 @@ function getDay2() {
       <div class="subheader">9️⃣ 回 22 PIECES</div>
       <ul>
         <li><a href="https://transit.yahoo.co.jp/search/result?from=小倉(京都府)&to=京都" target="_blank" rel="noopener noreferrer">⏲️小倉→京都站</a></li>
-        <li>唐吉訶德24H，明天飲料零食順便買</li>
-        <li>多買一點食物，明天山上吃</li>
+        <li>晚餐 京都車站 吃</li>
+        <li>唐吉訶德12點關，明天飲料零食順便買</li>
+        <li>多買一點食物(早、午餐)，明天山上吃</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("🚃 近鉄 小倉站", "34.893405954313955, 135.78212671519515", "walking")}</div>
