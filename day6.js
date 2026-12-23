@@ -8,21 +8,23 @@ function getDay6() {
       <div class="subheader">1️⃣ 退房 + 寄行李</div>
       <ul>
         <li><strong>09:00</strong> 退房</li>
+        <li><a href="https://transit.yahoo.co.jp/search/result?from=京都&to=四条(京都市営)" target="_blank" rel="noopener noreferrer">⏲️京都站→四条</a></li>
+        <li>八条口往地下→ 地鐵南改札→ 2號月台(国際会館行)→ 四条</li>
       </ul>
 
       <hr>
 
       <div class="subheader">2️⃣ 寶可夢中心 </div>
       <ul>
-        <li>SUINA室町 2F</li>
+        <li>SUINA室町 2F(四条#26)</li>
       </ul>
       ${btn("📍 SUINA室町", "35.003523277790606, 135.75844735896658", "transit")}
       <hr>
       
       <div class="subheader">3️⃣ 早午餐 </div>
       <ul>
-        <li>大丸3F:HARBS義大利麵(11am)、水果千層(10am)</li>
-        <li>勝田炸豬排</li>
+        <li>大丸3F(四条#3):HARBS義大利麵(11am)、水果千層(10am)</li>
+        <li>勝田炸豬排(11:30 四条#6)</li>
       </ul>
       <div class="cols">
         <div class="col">${btn("📍 大丸HARBS", "35.00375199630685, 135.76197590667567", "walking")}</div>
