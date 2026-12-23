@@ -35,12 +35,11 @@ function getDay6() {
       <div class="subheader">4️⃣ 三宅一生、藍瓶咖啡</div>
       <ul>
         <li>三宅一生 → 藍瓶(HUMAN MADE)</li>
+      </ul>
       <div class="cols">
         <div class="col">${btn("📍 ISSEY MIYAKE KYOTO", "35.00798544803317, 135.76398716632036", "walking")}</div>
         <div class="col">${btn("📍 藍瓶咖啡", "35.00845770698572, 135.7664698173423", "walking")}</div>
       </div>
-      </ul>
-      
       <hr>
 
       <div class="subheader">5️⃣ UQ旗艦 / GU </div>
