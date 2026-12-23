@@ -23,7 +23,7 @@ function getDay6() {
       
       <div class="subheader">3️⃣ 早午餐 </div>
       <ul>
-        <li>大丸3F(四条#3):HARBS義大利麵(11am)、水果千層(10am)</li>
+        <li>大丸3F(四条#3):水果千層(10am)、HARBS義大利麵(11am)</li>
         <li>勝田炸豬排(11:30 四条#6)</li>
       </ul>
       <div class="cols">
