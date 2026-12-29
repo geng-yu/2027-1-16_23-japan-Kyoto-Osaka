@@ -89,7 +89,7 @@ function getDay2() {
       <hr>
 
       <div class="alert alert-info">
-        <p>💡 提醒：查雪況、現場買票(明早 08:00 取車)</p>
+        <p>💡 提醒：查雪況、現場買票(明早 8AM 取車)</p>
         <ul>
           <li><a href="https://www.biwako-valley.com/winter/" target="_blank" rel="noopener noreferrer">琵琶湖山谷</a>・<a href="https://x.com/biwako801" target="_blank" rel="noopener noreferrer">X實況</a></li>
           <li><a href="https://www.hakodateyama.com/winter/" target="_blank" rel="noopener noreferrer">琵琶湖箱館山</a>・<a href="https://x.com/happy_hakochan" target="_blank" rel="noopener noreferrer">X實況</a></li>
