@@ -27,7 +27,6 @@ function getDay8() {
       <div class="subheader">2️⃣ 臨空港 Outlet(備)</div>
       <ul>
         <li>關空 → <strong>りんくうタウン</strong> 1 站 5 分</li>
-        <li>行李放關空置物櫃（或 Outlet 置物櫃）</li>
         <li>逛到 <strong>13:45</strong> 搭回關空</li>
       </ul>
       ${btn("🚃 臨空 Premium Outlets", "Rinku Premium Outlets", "transit")}
@@ -36,20 +35,21 @@ function getDay8() {
 
       <div class="subheader">3️⃣ 關西機場 14:15 前報到</div>
       
+      <div class="alert alert-warn">
+        <p>💡 退稅提醒</p>
+        <ul>
+          <li><strong>4F B/F櫃附近掃護照</strong></li>
+          <li><strong>✅ → 托運行李</strong></li>
+          <li><strong>❌ → 旁邊海關檢查</strong></li>
+        </ul>
+      </div>
+      
       <div class="border-card">
         <h3>🛫 國泰航空 CX565</h3>
         <div>16:15 KIX 起飛 → 18:30 TPE 抵達</div>
       </div>
       
       ${btn("📍 關西機場 T1", "Kansai International Airport Terminal 1", "walking")}
-
-      <div class="alert alert-warn">
-        <p>💡 退稅提醒</p>
-        <ul>
-          <li>順序：<strong>先到機場稅關 KIOSK 掃護照做「持出確認」→ 再託運行李</strong></li>
-          <li>確認完後由店家或退稅業者退款（信用卡／App，各店不同）</li>
-        </ul>
-      </div>
     `
   };
 }
