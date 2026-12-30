@@ -5,11 +5,10 @@ function getDay7() {
     fullTitle: "Day 7(五): 環球影城",
     caption: "1/22 (五)｜環球影城 平日",
     html: `
-      <div class="subheader">1️⃣ 走路到大門</div>
+      <div class="subheader">1️⃣ 6:30 出門</div>
       <ul>
-        <li>開園時間看官網當月公布</li>
         <li>檢查門票 QR 每人一張</li>
-        <li><strong>食物不能帶</strong>，飲料可以帶（水壺、寶特瓶）</li>
+        <li>安檢: <strong>食物不能帶</strong>，飲料可以帶(水壺、寶特瓶)</li>
       </ul>
       ${btn("📍 環球影城 大門", "Universal Studios Japan", "walking")}
       <hr>
