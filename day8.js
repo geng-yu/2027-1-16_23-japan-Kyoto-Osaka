@@ -34,9 +34,12 @@ function getDay8() {
       ${showFoodTable("臨空港")}
       <hr>
 
-      <div class="subheader">3️⃣ 14:15 前報到 → 16:15 起飛</div>
+      <div class="subheader">3️⃣ 關西機場 14:15 前報到</div>
       <ul>
-        <li>關空 T1 週六人多，<strong>14:15 前</strong>到櫃台</li>
+      <div class="border-card">
+        <h3>🛫 國泰航空 CX565</h3>
+        <div>16:15 KIX 起飛 → 18:30 TPE 抵達</div>
+      </div>
       </ul>
       ${btn("📍 關西機場 T1", "Kansai International Airport Terminal 1", "walking")}
 
