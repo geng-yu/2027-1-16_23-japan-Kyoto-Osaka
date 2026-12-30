@@ -29,7 +29,7 @@ function showFoodTable(region) {
     const note = r["備註"].replace(/\|/g, "｜");
     return `<tr>
       <td><a href="${url}" target="_blank" rel="noopener">📍 ${r["店名"]}</a></td>
-      <td>${r["時間"]}</td>
+      <td>${r["區"] || r["時間"]}</td>
       <td>${note}</td>
     </tr>`;
   }).join("");
@@ -40,7 +40,7 @@ function showFoodTable(region) {
       <div class="expander-body">
         <div class="caption" style="margin-bottom:6px;">營業時間以官網為準，點店名開 Google Maps</div>
         <table class="food-table">
-          <thead><tr><th>店名</th><th>時間</th><th>備註</th></tr></thead>
+          <thead><tr><th>店名</th><th>${rows[0]["區"] ? "區" : "時間"}</th><th>備註</th></tr></thead>
           <tbody>${trs}</tbody>
         </table>
       </div>
