@@ -8,9 +8,9 @@ function getDay7() {
       <div class="subheader">1️⃣ 6:30 出門</div>
       <ul>
         <li>檢查門票 QR 每人一張</li>
-        <li>安檢: <strong>食物不能帶</strong>，飲料可以帶(水壺、寶特瓶)</li>
+        <li><strong>食物、飲料不能帶</strong>，可帶水壺、瓶裝水</li>
+        <li>排隊時把票掃進 APP</li>
       </ul>
-      ${btn("📍 環球影城 大門", "Universal Studios Japan", "walking")}
       <hr>
 
       <div class="subheader">2️⃣ 入園後：App 抽整理券</div>
