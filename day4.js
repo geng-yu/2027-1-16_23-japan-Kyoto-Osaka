@@ -46,12 +46,11 @@ function getDay4() {
       ${showFoodTable("傘松籠神社")}
       <hr>
 
-      <div class="subheader">5️⃣ 伊根舟屋</div>
+      <div class="subheader">5️⃣ 伊根舟屋・搭船</div>
       <ul>
         <li><strong>伊根灣遊覽船</strong>(餵食時手臂與海平行)
-          <ul><li>或 <strong>海上計程車</strong>小船開進舟屋群底下，約 ¥1,000/人</li></ul>
+          <ul><li>或 <strong>海上計程車</strong>小船進舟屋底下</li></ul>
         </li>
-        <li><strong>舟屋街散步</strong> → 向井酒造(伊根滿開紅色米酒)→ INE CAFE(海景咖啡)</li>
       </ul>
       ${codeBlock("MapCode：652 603 078*43")}
       <div class="cols">
@@ -60,14 +59,20 @@ function getDay4() {
         <div class="col">${btn("搭船🅿️3", "35.671424633028344, 135.27696592321547", "driving")}</div>
       </div>
       ${btn("📍 伊根灣遊覽船乘船處", "35.670593163544304, 135.2773862355867", "walking")}
+      <hr>
+      <div class="subheader">6️⃣ 伊根舟屋・散步</div>
+      <ul>
+        <li>Tugboat Coffee、INE CAFE</li>
+      </ul>
       <div class="cols">
         <div class="col">${btn("散步🅿️1", "35.67588609020973, 135.2876171094408", "driving")}</div>
         <div class="col">${btn("散步🅿️2", "35.675009163323544, 135.28801877920432", "driving")}</div>
       </div>
+      ${btn("☕ Tugboat Coffee", "35.675634482129354, 135.28808874320555", "walking")}
       ${showFoodTable("伊根")}
       <hr>
 
-      <div class="subheader">6️⃣ 舞鶴（備二選一）</div>
+      <div class="subheader">7️⃣ 舞鶴（備二選一）</div>
       <ul>
         <li><strong>15:00</strong> 伊根出發</li>
         <li>走舞鶴若狹道(多40分)
@@ -84,7 +89,7 @@ function getDay4() {
       </div>
       <hr>
 
-      <div class="subheader">7️⃣ 回京都 → 還車</div>
+      <div class="subheader">8️⃣ 回京都 → 還車</div>
       <ul>
         <li>加滿油 → <strong>10pm 前</strong>還車</li>
         <li>🍽 晚餐：京都站周邊</li>
