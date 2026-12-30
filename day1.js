@@ -14,8 +14,8 @@ function getDay1() {
       <ul>
         <li><strong>14:45</strong> 落地</li>
         <li>買食物(入境1F:羅森 | 過空橋:全家)</li>
-        <div class="alert alert-error"><p>💡 利木津回程先換票</p></div>
       </ul>
+      <div class="alert alert-error"><p>💡 利木津回程先換票</p></div>
         <details class="expander">
           <summary>利木津巴士 時刻表 </summary>
           <div class="expander-body">
